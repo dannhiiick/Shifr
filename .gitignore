@@ -57,3 +57,9 @@ server.log
 *.sqlite
 *.sqlite3
 
+
+# Local agent/runtime artifacts
+agent-ctx/
+worklog.md
+.zscripts/*.pid
+
